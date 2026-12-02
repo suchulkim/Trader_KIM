@@ -2723,5 +2723,28 @@
   "typeTxt": "청산",
   "ccy": "USDT",
   "slAuto": 1677.64
+ },
+ {
+  "id": "4142527298274029569-1796137421577-1796198443646",
+  "ex": "OKX",
+  "instId": "ETH-USDT-SWAP",
+  "sym": "ETH",
+  "side": "short",
+  "lever": 5.0,
+  "openPx": 1699.83,
+  "closePx": 1685.49,
+  "size": 1.93,
+  "notional": 328.0672,
+  "openTime": 1796137421577,
+  "closeTime": 1796198443646,
+  "holdMin": 1017.0,
+  "pnl": 2.76762,
+  "fee": -0.22826322,
+  "funding": 0.04428559,
+  "realized": 2.58364237,
+  "pnlRatio": 0.008436,
+  "typeTxt": "청산",
+  "ccy": "USDT",
+  "slAuto": 1685.23
  }
 ]
