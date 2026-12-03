@@ -2815,5 +2815,28 @@
   "typeTxt": "청산",
   "ccy": "USDT",
   "slAuto": null
+ },
+ {
+  "id": "4151411798835949570-1796295792675-1796300198681",
+  "ex": "OKX",
+  "instId": "MU-USDT-SWAP",
+  "sym": "MU",
+  "side": "short",
+  "lever": 5.0,
+  "openPx": 738.97,
+  "closePx": 729.87,
+  "size": 0.47,
+  "notional": 347.3159,
+  "openTime": 1796295792675,
+  "closeTime": 1796300198681,
+  "holdMin": 73.4,
+  "pnl": 4.277,
+  "fee": -0.3451774,
+  "funding": 0.0,
+  "realized": 3.9318226,
+  "pnlRatio": 0.012314,
+  "typeTxt": "청산",
+  "ccy": "USDT",
+  "slAuto": 732.44
  }
 ]
