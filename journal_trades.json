@@ -2792,5 +2792,28 @@
   "typeTxt": "청산",
   "ccy": "USDT",
   "slAuto": 93.57
+ },
+ {
+  "id": "bn-MUUSDT-SHORT-331112189-331128211",
+  "ex": "BINANCE",
+  "instId": "MUUSDT",
+  "sym": "MU",
+  "side": "short",
+  "lever": null,
+  "openPx": 733.9678515625002,
+  "closePx": 729.43,
+  "size": 2.5599999999999996,
+  "notional": 1878.9577,
+  "openTime": 1796291264461,
+  "closeTime": 1796291606497,
+  "holdMin": 5.7,
+  "pnl": 11.61689998,
+  "fee": -1.4985194,
+  "funding": 0,
+  "realized": 10.11838058,
+  "pnlRatio": 0.006183,
+  "typeTxt": "청산",
+  "ccy": "USDT",
+  "slAuto": null
  }
 ]
