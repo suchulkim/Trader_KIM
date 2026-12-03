@@ -2769,5 +2769,28 @@
   "typeTxt": "청산",
   "ccy": "USDT",
   "slAuto": null
+ },
+ {
+  "id": "4153631404547862534-1796290262197-1796291499952",
+  "ex": "OKX",
+  "instId": "SNDK-USDT-SWAP",
+  "sym": "SNDK",
+  "side": "short",
+  "lever": 5.0,
+  "openPx": 91.93,
+  "closePx": 91.16,
+  "size": 20.502,
+  "notional": 1884.7489,
+  "openTime": 1796290262197,
+  "closeTime": 1796291499952,
+  "holdMin": 20.6,
+  "pnl": 15.78654,
+  "fee": -1.31143093,
+  "funding": 0.0,
+  "realized": 14.47510907,
+  "pnlRatio": 0.008376,
+  "typeTxt": "청산",
+  "ccy": "USDT",
+  "slAuto": 93.57
  }
 ]
