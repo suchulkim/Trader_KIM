@@ -2907,5 +2907,28 @@
   "typeTxt": "청산",
   "ccy": "USDT",
   "slAuto": null
+ },
+ {
+  "id": "4160057205514268673-1796481765989-1796486226622",
+  "ex": "OKX",
+  "instId": "ANTHROPIC-USDT-SWAP",
+  "sym": "ANTHROPIC",
+  "side": "short",
+  "lever": 5.0,
+  "openPx": 128.26,
+  "closePx": 128.50637404580152,
+  "size": 3.668,
+  "notional": 470.4577,
+  "openTime": 1796481765989,
+  "closeTime": 1796486226622,
+  "holdMin": 74.3,
+  "pnl": -0.9037,
+  "fee": -0.32977223,
+  "funding": 0.0,
+  "realized": -1.23347223,
+  "pnlRatio": -0.001921,
+  "typeTxt": "청산",
+  "ccy": "USDT",
+  "slAuto": 139.3
  }
 ]
