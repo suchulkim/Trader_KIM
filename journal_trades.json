@@ -2884,5 +2884,28 @@
   "typeTxt": "청산",
   "ccy": "USDT",
   "slAuto": 797.1
+ },
+ {
+  "id": "4159014188980334594-1796450681674-1796457585687",
+  "ex": "OKX",
+  "instId": "NVDA-USDT-SWAP",
+  "sym": "NVDA",
+  "side": "short",
+  "lever": 5.0,
+  "openPx": 134.31,
+  "closePx": 134.8,
+  "size": 13.59,
+  "notional": 1825.2729,
+  "openTime": 1796450681674,
+  "closeTime": 1796457585687,
+  "holdMin": 115.1,
+  "pnl": -6.6591,
+  "fee": -1.59893235,
+  "funding": 0.0,
+  "realized": -8.25803235,
+  "pnlRatio": -0.003648,
+  "typeTxt": "청산",
+  "ccy": "USDT",
+  "slAuto": null
  }
 ]
