@@ -9,7 +9,8 @@
  * 각 이벤트 필드: dateKST(YYYY-MM-DD), timeKST(HH:MM, KST), dateLabel(표시용 한글 날짜),
  *                event(제목), tickers(관련 종목 배열), importance(1~5), note(선택, 부연설명)
  * 모든 일시는 한국시간(KST, UTC+9) 기준입니다.
- * 마지막 업데이트: 2026-11-29 (일) 저녁 (KST) — 일요일 정기 점검: 지난주(11/23~11/29) (결과 확정) 20건·(일정 경과) 2건 — 젠슨 황 엔비디아 CEO 복귀(11/23)로 NVDA +31.5%·나스닥 +6.5%, S&P 주간 +5.60%·나스닥 +6.68%, 금통위 3.25% 인상(5:2)·성장률 2027년 4.1%, 코스피 11/25 -6.16% 사이드카 후 11/27 4,915.68, 3분기 GDP 잠정 4.3%·10월 근원 PCE 3.3%(예상 상회), 컨퍼런스보드 103.3 급등, Dell 매출 +103%·FY27 가이던스 상향, 11월 1~20일 수출 +101.5%, 12월 FOMC 25bp 인상 확률 약 98%·블랙아웃 돌입, BTC 약 $59K·11월 BTC ETF 사상 최대 유출, WLFI 폭락. 정정 2건: 산업활동동향(11/30)·한국 CPI(12/2) 발표 08:00 확정. 업데이트 19건: OPEC+·스페인 총선·MSCI·SK하이닉스 배당·GTC DC(황 기조연설 KST 12/2 04:00 미확정)·FOMC·브로드컴·Glamsterdam(Hoodi 12/15)·테슬라 주총·SpaceX 락업·수출입·HICP·ISM·Marvell 등·Salesforce 등·11월 고용 예상(+9.0만·4.1%)·RBNZ·CPI·BOJ/ECB/BoE. 추가 28건: 결과 7건(엔비디아 황 복귀·韓 1~20일 수출·11/25 美·코스피 주간·美 주간 마감·연준 블랙아웃·크립토), 中 PMI·우에다 연설·증안펀드 회동·토큰 언락·Rubrik·ADP·ISM 서비스·DocuSign 등·미시간·나스닥 23시간 거래·RBA·국채 입찰·Lululemon·中 CPI·BoC·Adobe·SNB·Costco/Oracle·예산 시한·Hoodi·11월 PPI. DAILY_SCHEDULE 11/30(월) 07:00~12/1(화) 07:00로 교체
+ * 마지막 업데이트: 2026-12-06 (일) 저녁 (KST) — 일요일 정기 점검: 지난주(11/30~12/6) (결과 확정) 19건·(일정 경과) 4건 — 11월 고용 -0.6만(예상 +8~9만, 사이클 첫 감소)·실업률 4.0%, ISM 제조 55.4·서비스 55.8, JOLTS 773.9만, ADP +7.6만, 미시간 55.7, WSJ 'OpenAI 매출 목표 20% 미달'+엔비디아 10-Q 지연 우려로 12/4 NVDA -7.81%·AVGO -7.82%·나스닥 -2.37%(주간 S&P 보합), 코스피 6연속 상승 5,518 후 12/4 -5.01% 사이드카(주간 +6.63%), 韓 11월 수출 $1,216억(+100.2%)·반도체 비중 51.8%, 韓 CPI 2.7%, BTC 양자 보안 우려·ETF $18억 유출로 $41~45K(2년래 최저), 젠슨 황 상원 청문회(밀반입 인정)·GTC DC 기조연설 불참, 테슬라 주총 이사 재선임, OPEC+ 2027 쿼터 결정 6월로 연기, 스페인 우파 승리, 유로존 HICP 3.7%. 정정 3건: Lululemon·Synopsys·Adobe·Costco (예상)→(확정), Oracle 실적 美 12/14로 정정. 업데이트 13건: 나스닥 23시간·RBA·국채 입찰·中 CPI·BoC·SNB·예산 시한·Hoodi·RBNZ·CPI 예상치·FOMC·브로드컴·BOJ. 추가 13건: 결과 5건(황 청문회·OpenAI 쇼크·美 주간·코스피 주간·크립토), 엔비디아 10-Q 연장 기한(추정)·유로존 GDP·韓 경상수지/中 수출·美 무역수지·韓 3Q GDP·韓 선물옵션 동시만기·韓 1~10일 수출/英 GDP·Oracle 실적. DAILY_SCHEDULE 12/7(월) 07:00~12/8(화) 07:00로 교체
+ *   (이전) 2026-11-29 (일) 저녁 (KST) — 일요일 정기 점검: 지난주(11/23~11/29) (결과 확정) 20건·(일정 경과) 2건 — 젠슨 황 엔비디아 CEO 복귀(11/23)로 NVDA +31.5%·나스닥 +6.5%, S&P 주간 +5.60%·나스닥 +6.68%, 금통위 3.25% 인상(5:2)·성장률 2027년 4.1%, 코스피 11/25 -6.16% 사이드카 후 11/27 4,915.68, 3분기 GDP 잠정 4.3%·10월 근원 PCE 3.3%(예상 상회), 컨퍼런스보드 103.3 급등, Dell 매출 +103%·FY27 가이던스 상향, 11월 1~20일 수출 +101.5%, 12월 FOMC 25bp 인상 확률 약 98%·블랙아웃 돌입, BTC 약 $59K·11월 BTC ETF 사상 최대 유출, WLFI 폭락. 정정 2건: 산업활동동향(11/30)·한국 CPI(12/2) 발표 08:00 확정. 업데이트 19건: OPEC+·스페인 총선·MSCI·SK하이닉스 배당·GTC DC(황 기조연설 KST 12/2 04:00 미확정)·FOMC·브로드컴·Glamsterdam(Hoodi 12/15)·테슬라 주총·SpaceX 락업·수출입·HICP·ISM·Marvell 등·Salesforce 등·11월 고용 예상(+9.0만·4.1%)·RBNZ·CPI·BOJ/ECB/BoE. 추가 28건: 결과 7건(엔비디아 황 복귀·韓 1~20일 수출·11/25 美·코스피 주간·美 주간 마감·연준 블랙아웃·크립토), 中 PMI·우에다 연설·증안펀드 회동·토큰 언락·Rubrik·ADP·ISM 서비스·DocuSign 등·미시간·나스닥 23시간 거래·RBA·국채 입찰·Lululemon·中 CPI·BoC·Adobe·SNB·Costco/Oracle·예산 시한·Hoodi·11월 PPI. DAILY_SCHEDULE 11/30(월) 07:00~12/1(화) 07:00로 교체
  *   (이전) 2026-11-22 (일) 저녁 (KST) — 일요일 정기 점검: 지난주(11/16~11/22) (결과 확정) 18건·(일정 경과) 3건 — 엔비디아 Q3 매출 $1,158억·가이던스 $1,300억 상회에도 11/20 SEC 조사 보도로 -14%, 앤트로픽 공모가 $83(밴드 상단 초과)·첫날 종가 $97.17, S&P 주간 -8.61%·나스닥 -10.02%(조정 진입), 코스피 11/20 -5.21%(4,869.96, 사이드카), BTC 약 $60K(-12%)·IBIT 최대 유출, FOMC 의사록 '거의 모두 추가 인상' → 12월 인상 확률 약 95%, 소매판매 +0.2%(부합)·엠파이어 7.8·필리 6.3 급락, 韓 연간 수출 1조달러 돌파, 호르무즈 사실상 봉쇄. 정정 2건: 브로드컴 실적 (확정) KST 12/11→12/10 07:00, 테슬라 주총 KST 12/4 06:00, 윌리엄스 발언 11/16→11/17. 업데이트: 금통위(3.25% 인상 전망)·GDP/PCE 예상치·FOMC·OPEC+·GTC DC·SpaceX 락업·MSCI·베이지북 확정. 추가 31건: 결과 7건(호르무즈·코스피·수출 1조달러·美 주간 마감·연준 발언·크립토·PANW/INTU), PMI 예비·국채 입찰·Zoom/Dell/ADI/Marvell/CRWD/Salesforce 실적(확정)·컨퍼런스보드·추수감사절 휴장·조기 마감·도쿄 CPI·Deribit 옵션 만기·토큰 언락·韓 산업활동/수출/CPI·유로존 HICP·ISM/JOLTS·11월 고용(12/4)·11월 CPI(12/10)·RBNZ·BOJ/ECB. DAILY_SCHEDULE 11/23(월) 07:00~11/24(화) 07:00로 교체
  *   (이전) 2026-11-15 (일) 저녁 (KST) — 일요일 정기 점검: 지난주(11/9~11/15) (결과 확정) 11건·(일정 경과) 15건 — 10월 CPI +0.4%(근원 +0.3%, 예상 상회)·PPI +0.3%(전년비 6.5%)로 12월 25bp 인상 사실상 완전 반영, 젠슨 황 엔비디아 CEO 사임(美 11/12, 크레스 임시 CEO), MSCI Strategy 제외 확정(11/30 적용), 코어위브·시스코·AMAT 실적 상회에도 하락, 11월 1~10일 수출 +111.9%(반도체 +331%), 韓 10월 취업자 +13.9만, 中 CPI 0.7%·PPI 5.7%, S&P 주간 +2.51%·BTC 약 $68K. 정정: 앤트로픽 상장 11/15→美 11/19 첫 거래(밴드 $70~78), VanEck JitoSOL 11/15 기한 소멸(나스닥 10/14 철회), 엔비디아 실적 공개 KST 11/18 06:20·콜 07:00. 추가 11건: 결과 4건(황 사임·코스피·美 주간 마감·스타십), 워시 연설(KST 11/17 02:00), 앤트로픽 공모가, 英·유로존 CPI, 바 발언, 韓 PPI·日 CPI·中 LPR, 1~20일 수출(1조달러 돌파), 베이지북. 소매판매 예상 0.0% 반영. DAILY_SCHEDULE 11/16(월) 07:00~11/17(화) 07:00로 교체
  *   (이전) 2026-11-08 (일) 저녁 (KST) — 일요일 정기 점검: 지난주(11/2~11/8) (결과 확정) 22건·(일정 경과) 4건 — 민주당 상·하원 장악 후 11/5 나스닥 -5.5%·AMD -17.3%, 11/6 코스피 -6.02% 서킷브레이커(5,059.69), 10월 고용 +16.5만·실업률 4.1%(12월 인상 확률 약 75%), ISM 제조 55.5/서비스 54.5, RBA 4.85%·BoE 4.00% 인상, 애플·팔란티어·AMD·SMCI·Arista·퀄컴·Arm·서클 실적, 바이낸스 ZK 준비금 증명 공개, 유가 주간 -13~16%. 과거 미표기 9~10월 일정 39건 (결과 확정)/(일정 경과) 표기. 정정: 애플 배당락 11/10→11/12, 서클 실적 11/4 확정, SanDisk 분할 반영 11/20·수능일 개장 10:00 확정. 추가 24건: 결과 3건(11/5 美 급락·11/6 코스피·주간 마감), 中 CPI·PPI, 연준 발언, NFIB, 한국 고용·1~10일 수출, 英·日 GDP, 시스코·AMAT(확정)·HD·텐센트·월마트 등 실적, IEA, 토큰 언락, 20년물 입찰, 미시간 확정치. CPI(전년비 미발표)·PPI·국채 입찰 규모 업데이트. DAILY_SCHEDULE 11/9(월) 07:00~11/10(화) 07:00로 교체
@@ -479,9 +480,9 @@ const SEPTEMBER_2026_SCHEDULE = [
     note: "발표 시각 미확인(통상 美 장마감 후 → KST 11/12 새벽). 10/16 확정된 '비영업회사' 규칙 적용 첫 정기변경 업데이트(11/8): 美 11/11 발표(시각 미확인). Strategy·Metaplanet 잠정 제외 명단, 적용은 11/30 장마감 후(DL News·cryptoticker) 결과(11/15): 美 11/11 17시 ET 직후(=KST 11/12 07시경) 발표 — Strategy(MSTR) MSCI USA 지수 제외 확정(MSCI World·ACWI 동반 제외), 감시목록 없이 직행. 적용 11/30 종가. MSCI 연계 펀드 보유 약 1,300만주(발행주식 약 3.1%). MSTR 11/11 종가 $122.35 → 시간외 약 -1.75~-2.3%(24/7 Wall St.·TradingKey), 11/13 -2.44%, 주간 약 -13.4%(CappNotes·Eurasia Business News)" },
 
   { dateKST: "2026-12-01", timeKST: "06:00", dateLabel: "12월 1일 (화)",
-    event: "MSCI 11월 정기변경 적용 (美 현지 11/30 마감) — Strategy 제외 반영",
+    event: "MSCI 11월 정기변경 적용 (美 현지 11/30 마감) — Strategy 제외 반영 (결과 확정)",
     tickers: ["MSTR","BTC"], importance: 3,
-    note: "美 현지 11/30(월) 종가 기준 리밸런싱(EST 전환으로 마감 KST 06:00). 패시브 매도 물량은 마감 동시호가에 집중 — Strategy 추정 약 1,300만주 업데이트(11/15): MSCI 11/11 발표로 제외 확정(MSCI USA→World·ACWI). JPMorgan은 타 지수사 동반 시 최대 $88억 유출 추정(TradingKey) 업데이트(11/22): Metaplanet·Upexi도 제외, Sharplink 관찰대상. JPMorgan 매도 추정 약 $28억(Cointelegraph). Strategy 주간 -30.3%($77.80, 11/20) 업데이트(11/29): Strategy 자체 추정 강제 매도 약 $28억, 타 지수 동반 시 최대 $88억(JPMorgan) (FinanceFeeds). 11/16~22 457 BTC 추가 매입·보유 851,305 BTC·평단 $75,446(8-K)" },
+    note: "美 현지 11/30(월) 종가 기준 리밸런싱(EST 전환으로 마감 KST 06:00). 패시브 매도 물량은 마감 동시호가에 집중 — Strategy 추정 약 1,300만주 업데이트(11/15): MSCI 11/11 발표로 제외 확정(MSCI USA→World·ACWI). JPMorgan은 타 지수사 동반 시 최대 $88억 유출 추정(TradingKey) 업데이트(11/22): Metaplanet·Upexi도 제외, Sharplink 관찰대상. JPMorgan 매도 추정 약 $28억(Cointelegraph). Strategy 주간 -30.3%($77.80, 11/20) 업데이트(11/29): Strategy 자체 추정 강제 매도 약 $28억, 타 지수 동반 시 최대 $88억(JPMorgan) (FinanceFeeds). 11/16~22 457 BTC 추가 매입·보유 851,305 BTC·평단 $75,446(8-K) 결과(12/6): 美 11/30 종가 기준 MSCI USA 지수에서 Strategy 제외 적용 완료. Strategy 11/29 기준 보유 852,500 BTC(평단 $75,424). MSTR 12/4 종가 $64.40(-9.24%, 52주 신저가) — BTC 급락 동반, 12월 매매 공시 없음(12/5 기준) (CEO Economy)" },
 
   { dateKST: "2026-10-19", timeKST: null, dateLabel: "10월 19일 (월, 대만)",
     event: "Micron 타오위안 노조 타이베이 집회 (파업 아님) (일정 경과)",
@@ -617,9 +618,9 @@ const SEPTEMBER_2026_SCHEDULE = [
     note: "결과: 11/2 업데이트로 10/31 스냅샷 기준 10종(BTC·ETH·USDT·BNB·SOL·USDC·XRP·USD1·RLUSD·ZEC) ZK 준비금 증명 공개, 11/4 스냅샷으로 대상 확대 예정. 출금은 11/3 04:00 UTC부터 100여 개 자산·네트워크로 확대(단계적 재개 지속). 재개 후 9.5시간 순유출 $36.4억, 누적 약 $110억 보도(Yahoo) | 사전 정보: 11/2 약속에서 '11/3까지'로 변경(crypto.news). BTC·ETH·USDT·BNB·SOL·USDC·XRP 등 '완전 담보' 주장 검증 이벤트 — 공개 시각 미확인" },
 
   { dateKST: "2026-11-29", timeKST: null, dateLabel: "11월 29일 (일)",
-    event: "OPEC+ 전체 장관회의 (빈) — 2027년 쿼터 기준선",
+    event: "OPEC+ 전체 장관회의 (빈) — 2027년 쿼터 기준선 (결과 확정)",
     tickers: ["CL"], importance: 4,
-    note: "House of Saud 보도 기준 11/29 빈 개최. 그룹 전체 200만 b/d 감산은 12/31 만료, 2027년 기준선(용량 감사 결과) 논의 — 시각 미확인 업데이트(11/22): OPEC 보도자료(11/1)로 7개국 회의 11/29 확정, 12월 산유량 동결 유지. 전체 장관회의도 11/29(WorldOil). 호르무즈 사실상 봉쇄 상황에서 개최 업데이트(11/29): 로이터 소식통(FinanceFeeds) — 2027년 1분기 목표 동결 원칙 합의, 이라크·카자흐스탄 용량 상향 요구가 쟁점. 11/28 브렌트 $95.44. 회의 결과 미확인(KST 11/29 저녁 기준)" },
+    note: "House of Saud 보도 기준 11/29 빈 개최. 그룹 전체 200만 b/d 감산은 12/31 만료, 2027년 기준선(용량 감사 결과) 논의 — 시각 미확인 업데이트(11/22): OPEC 보도자료(11/1)로 7개국 회의 11/29 확정, 12월 산유량 동결 유지. 전체 장관회의도 11/29(WorldOil). 호르무즈 사실상 봉쇄 상황에서 개최 업데이트(11/29): 로이터 소식통(FinanceFeeds) — 2027년 1분기 목표 동결 원칙 합의, 이라크·카자흐스탄 용량 상향 요구가 쟁점. 11/28 브렌트 $95.44. 회의 결과 미확인(KST 11/29 저녁 기준) 결과(12/6): 11/29 제42차 OPEC+ 장관회의 — 신규 생산 목표 없이 동결, 회원국 최대 지속가능 생산능력 독립 평가를 2027년 기준선 참고치로 승인했으나 2027년 생산량 결정은 이라크(5.9백만 b/d 요구 vs 평가 4.9백만)·카자흐 이견으로 연기. 다음 장관회의 2027년 6월 6일(시장 상황 따라 조기 가능). 11월 브렌트 약 -18%·WTI 약 -19% 월간 하락 (OGJ)" },
 
   { dateKST: "2026-11-03", timeKST: "06:00", dateLabel: "11월 3일 (화)",
     event: "Palantir(PLTR) 3분기 실적 발표(확정) (결과 확정)",
@@ -666,9 +667,9 @@ const SEPTEMBER_2026_SCHEDULE = [
     tickers: ["EWY","KORU"], importance: 4, note: "결과: 기준금리 3.00%→3.25% 인상(올해 7·8월 이후 세 번째), 표결 5:2(황건일·이수형 동결 소수의견). 수정 전망 — 성장률 2026년 3.3→3.9%·2027년 2.9→4.1%, 근원물가 2026·2027년 2.6%. 6개월 조건부 금리 경로 중간값 3.50%(3.50%에 8명). 신현송 총재 '물가 목표 안착 확신 때까지 대응', '증시 상승 여력' 언급 (뉴스1·뉴데일리·아시아경제·파이낸셜뉴스) | 사전 정보: 2026년 정례회의 마지막 일정 업데이트(11/22): 현 기준금리 3.00%, 증권사 10곳 모두 3.25% 인상 전망·9곳은 2027년 말 3.50% 예상(뉴스1). 수정 경제전망 함께 발표. 발표 시각 10:00은 관례 기준(미확인)" },
 
   { dateKST: "2026-11-30", timeKST: null, dateLabel: "11월 30일 (월)",
-    event: "NVIDIA GTC Washington, D.C. 2026 개막 (~12/3)",
+    event: "NVIDIA GTC Washington, D.C. 2026 개막 (~12/3) (결과 확정)",
     tickers: ["NVDA","AMD","AVGO"], importance: 3,
-    note: "젠슨 황 기조연설 통상 첫날 진행(정확한 KST 시각은 근접 시 재확인 필요). 정치적 수도에서 열리는 만큼 AI 규제·국방/정부 AI 인프라 메시지 비중이 클 전망 — 경쟁사 AMD·AVGO 밸류체인에도 간접 영향 업데이트(11/22): 공식 페이지 — 11/30 워크숍, 12/1~3 컨퍼런스·엑스포. 젠슨 황 사임(11/12)으로 기조연설자·일시 미확인 업데이트(11/29): 젠슨 황 11/23 CEO 복귀(Al Jazeera). 황 기조연설 美 12/1 14:00~16:00 ET(KST 12/2 04:00) 보도(HotHardware·ElevenForum) — Longbridge는 같은 날 이언 벅 기조연설로 표기, 미확정. 12/3 10:00 ET(KST 12/4 00:00) 상원 은행위 수출통제 증언 보도(Longbridge)" },
+    note: "젠슨 황 기조연설 통상 첫날 진행(정확한 KST 시각은 근접 시 재확인 필요). 정치적 수도에서 열리는 만큼 AI 규제·국방/정부 AI 인프라 메시지 비중이 클 전망 — 경쟁사 AMD·AVGO 밸류체인에도 간접 영향 업데이트(11/22): 공식 페이지 — 11/30 워크숍, 12/1~3 컨퍼런스·엑스포. 젠슨 황 사임(11/12)으로 기조연설자·일시 미확인 업데이트(11/29): 젠슨 황 11/23 CEO 복귀(Al Jazeera). 황 기조연설 美 12/1 14:00~16:00 ET(KST 12/2 04:00) 보도(HotHardware·ElevenForum) — Longbridge는 같은 날 이언 벅 기조연설로 표기, 미확정. 12/3 10:00 ET(KST 12/4 00:00) 상원 은행위 수출통제 증언 보도(Longbridge) 결과(12/6): 젠슨 황은 의회 일정(12/3 상원 은행위 청문회·비공개 안보위 회의)으로 GTC DC 공개 행사 불참, 美 12/1 14:00 ET 기조연설은 이언 벅 부사장이 대체(KuCoin). 신제품 발표 내용은 미확인. 12/3 상원 청문회에서 황은 자사 칩의 중국 밀반입을 처음 인정, 11/12 사임 배경으로 사내 관계 시인(OPB)" },
 
   { dateKST: "2026-12-08", timeKST: "23:30", dateLabel: "12월 8일 (화)",
     event: "SpaceX(SPCX) 180일 락업 전체 만료",
@@ -678,11 +679,11 @@ const SEPTEMBER_2026_SCHEDULE = [
   { dateKST: "2026-12-10", timeKST: "04:00", dateLabel: "12월 10일 (목)",
     event: "FOMC 금리결정 발표 (12/8~9 회의)",
     tickers: ["EWY","ETH","META","GOOGL","KORU","MSTR","MU","NVDA","SKHY","SPY","ONDO","SOL","SNDK","SOXL","QQQ","TSLA","TSM","AAPL","AMZN","AMD","CL","BTC","XAU","PLTR","AVGO","CRCL"],
-    importance: 5, note: "2026년 마지막 FOMC (EST 전환으로 발표시각 04:00 KST). 9월 의사록상 '연내 1회 추가 인상'이 10월에 나오지 않으면 이 회의가 유력 시점 업데이트(11/22): 연준 캘린더 확정 — 성명 美 12/9 14:00 ET(KST 12/10 04:00)·기자회견 04:30. 10월 의사록 후 CME 25bp 인상 확률 약 95%·50bp 약 5%, Polymarket 25bp 인상 89.5%(11/22). 월러 50bp 가능성 언급. 블랙아웃 美 11/28(토) 시작 추정(관례 기준, 미확인) 업데이트(11/29): 블랙아웃 11/28~12/10. 워시 의장 기자회견 KST 12/10 04:30. 현 3.75~4.00%, 25bp 인상 확률 약 95~98%(CME FedWatch 인용 CappNotes·fxbrokertrust, FatTail 자체 계산 98.7%) — 점도표 포함" },
+    importance: 5, note: "2026년 마지막 FOMC (EST 전환으로 발표시각 04:00 KST). 9월 의사록상 '연내 1회 추가 인상'이 10월에 나오지 않으면 이 회의가 유력 시점 업데이트(11/22): 연준 캘린더 확정 — 성명 美 12/9 14:00 ET(KST 12/10 04:00)·기자회견 04:30. 10월 의사록 후 CME 25bp 인상 확률 약 95%·50bp 약 5%, Polymarket 25bp 인상 89.5%(11/22). 월러 50bp 가능성 언급. 블랙아웃 美 11/28(토) 시작 추정(관례 기준, 미확인) 업데이트(11/29): 블랙아웃 11/28~12/10. 워시 의장 기자회견 KST 12/10 04:30. 현 3.75~4.00%, 25bp 인상 확률 약 95~98%(CME FedWatch 인용 CappNotes·fxbrokertrust, FatTail 자체 계산 98.7%) — 점도표 포함 업데이트(12/6): 로이터 조사 93명 전원 25bp 인상(4.00~4.25%) 예상, 약 60%는 내년 3월 말까지 추가 인상 전망. 시장은 2027년 말까지 25bp 3회 인상 반영, 월러 50bp 가능성 언급(Newsquawk). 11월 고용 -0.6만 후 Polymarket 25bp 96%·50bp 2%·동결 2%(Unusual Whales). 성명 KST 12/10 04:00·워시 기자회견 04:30" },
 
   { dateKST: "2026-12-10", timeKST: "07:00", dateLabel: "12월 10일 (목)",
     event: "Broadcom(AVGO) 4분기 실적 발표(확정)",
-    tickers: ["AVGO"], importance: 5, note: "美 현지 12/10 장마감 후 예상 — 회사 공지 전. 가이던스 매출 $348억·AI $217억, Anthropic 자금 지원($420억 대출·$600억 조달) 구조 설명 주목 업데이트(11/1): MarketBeat 추정은 美 12/9(수) 장마감 후(=KST 12/10 06:00)로 기존 12/10과 다름 — 회사 공지 전이라 날짜 미확정. 10/30 AVGO -5% 이상 정정(12/11→12/10): 브로드컴 공지(11/9) — 美 12/9(수) 장마감 후 발표, 콜 17:00 ET(=KST 12/10 07:00) 확정. FOMC 결정(KST 04:00) 3시간 뒤 업데이트(11/29): 브로드컴 IR 공지로 美 12/9 장마감 후·콜 KST 12/10 07:00 재확인. 11/27 $312.34(주간 -9.90%) — 알파벳 2027년 TPU 물량 약 20% 축소 보도 (JournalArta)" },
+    tickers: ["AVGO"], importance: 5, note: "美 현지 12/10 장마감 후 예상 — 회사 공지 전. 가이던스 매출 $348억·AI $217억, Anthropic 자금 지원($420억 대출·$600억 조달) 구조 설명 주목 업데이트(11/1): MarketBeat 추정은 美 12/9(수) 장마감 후(=KST 12/10 06:00)로 기존 12/10과 다름 — 회사 공지 전이라 날짜 미확정. 10/30 AVGO -5% 이상 정정(12/11→12/10): 브로드컴 공지(11/9) — 美 12/9(수) 장마감 후 발표, 콜 17:00 ET(=KST 12/10 07:00) 확정. FOMC 결정(KST 04:00) 3시간 뒤 업데이트(11/29): 브로드컴 IR 공지로 美 12/9 장마감 후·콜 KST 12/10 07:00 재확인. 11/27 $312.34(주간 -9.90%) — 알파벳 2027년 TPU 물량 약 20% 축소 보도 (JournalArta) 업데이트(12/6): EPS 컨센 $3.45(전년 $1.61, Nasdaq), 콜 17:00 ET 재확인(StockTitan). 12/4 OpenAI 매출 목표 미달 보도로 AVGO $317.18(-7.82%) (Motley Fool)" },
 
   { dateKST: "2026-10-21", timeKST: "05:05", dateLabel: "10월 21일 (수)",
     event: "SpaceX(SPCX) 3분기 실적 발표 (결과 확정)",
@@ -1017,14 +1018,14 @@ const SEPTEMBER_2026_SCHEDULE = [
     note: "결과: 3분기 GDP 잠정 4.3%(속보 3.4%·예상 3.6%, 대폭 상향). 10월 PCE 전월비 +0.3%·전년비 3.8%(예상 3.8%·이전 3.7%), 근원 전월비 +0.3%·전년비 3.3%(예상 3.2%·이전 3.1%, 상회). 개인소득 +0.7%·지출 +0.3%, 내구재 +0.2%. 신규 실업수당 18.9만(예상 20.0만). 발표 후 12월 인상 확률 94~98% (FatTail·fxbrokertrust·StockAnalysis) | 사전 정보: 美 11/25 08:30 ET(추수감사절 전날). 속보치 GDP 3.4%·9월 PCE 3.6%/근원 3.1% 이후 업데이트. 예상치 미확인 업데이트(11/22): 예상 — GDP 3.5%(속보 3.4%), PCE 전월비 0.3%(이전 0.5%)·전년비 3.6~3.8%(전망처별 엇갈림), 근원 PCE 전월비 0.3%·전년비 3.2%(이전 3.1%), 개인소득 0.3%·지출 0.4%, 내구재 0.5%(이전 1.9%), 실업수당 20.0만(이전 20.3만, 추수감사절로 하루 당겨짐). KST 11/26 00:00 신규주택판매(예상 64.5~67.0만·이전 67.6만) (ActionForex·economicweekly·Newsquawk)" },
 
   { dateKST: "2026-11-30", timeKST: null, dateLabel: "11월 30일 (월)",
-    event: "SK하이닉스 3분기 배당 기준일 (주당 2만원)",
+    event: "SK하이닉스 3분기 배당 기준일 (주당 2만원) (결과 확정)",
     tickers: ["SKHY","EWY","KORU"], importance: 3,
-    note: "실적연동 1만원+특별배당 1만원, 총 약 14.1조. 지급은 기준일로부터 1개월 내(SBS Biz·아시아경제) 업데이트(11/29): 배당 받으려면 11/26까지 매수 필요(기준일 11/30), 특별배당은 키옥시아 투자 이익 재원. 지급일 미확인 (여성신문)" },
+    note: "실적연동 1만원+특별배당 1만원, 총 약 14.1조. 지급은 기준일로부터 1개월 내(SBS Biz·아시아경제) 업데이트(11/29): 배당 받으려면 11/26까지 매수 필요(기준일 11/30), 특별배당은 키옥시아 투자 이익 재원. 지급일 미확인 (여성신문) 결과(12/6): 기준일 경과. 11/30 SK하이닉스 1,237,000원(+11.44%)·12/4 1,253,000원(-6.28%). 지급일은 여전히 미확인 (서플·onblanc)" },
 
   { dateKST: "2026-12-04", timeKST: "06:00", dateLabel: "12월 4일 (금)",
-    event: "Tesla 연례 주주총회 (기가 텍사스)",
+    event: "Tesla 연례 주주총회 (기가 텍사스) (결과 확정)",
     tickers: ["TSLA","SPCX"], importance: 3,
-    note: "DEF 14A 기준 美 12/3 개최(Not a Tesla App). 머스크의 SpaceX-테슬라 결합 시사 이후 첫 주총 — 시각 미확인 정정(12/3→KST 12/4 06:00): 美 12/3 15:00 CT 개최(Drive Tesla Canada). 안건 — 머스크·덴홈·스트라우벨 이사 재선임, 보수 자문투표, 감사인 승인. 주주제안 없음 업데이트(11/29): 16:00 ET(Longbridge) 재확인. 11/27 약 $400(주간 +15.7%) — SpaceX 합병설 (Atrani·CappNotes)" },
+    note: "DEF 14A 기준 美 12/3 개최(Not a Tesla App). 머스크의 SpaceX-테슬라 결합 시사 이후 첫 주총 — 시각 미확인 정정(12/3→KST 12/4 06:00): 美 12/3 15:00 CT 개최(Drive Tesla Canada). 안건 — 머스크·덴홈·스트라우벨 이사 재선임, 보수 자문투표, 감사인 승인. 주주제안 없음 업데이트(11/29): 16:00 ET(Longbridge) 재확인. 11/27 약 $400(주간 +15.7%) — SpaceX 합병설 (Atrani·CappNotes) 결과(12/6): 美 12/3 개최 — 머스크·덴홈·스트라우벨 이사 재선임(덴홈 반대 약 24.4%·머스크 4.4%·스트라우벨 6.4%), 보수 자문투표 찬성 약 86.6%, PwC 감사인 승인 약 97.2%(8-K, FourWeekMBA). 덴홈 의장 'SpaceX 거래는 아직 없다' 취지 — 합병 발표 없음(Bloomberg Gov). TSLA 주가 반응 미확인" },
   { dateKST: "2026-11-06", timeKST: "06:00", dateLabel: "11월 6일 (금)",
     event: "美 증시 선거 후 AI·반도체 급락 — 나스닥 -5.5% (결과 확정)",
     tickers: ["EWY","ETH","META","GOOGL","KORU","MSTR","MU","NVDA","SKHY","SPY","ONDO","SOL","SNDK","SOXL","QQQ","TSLA","TSM","AAPL","AMZN","AMD","CL","BTC","XAU","PLTR","AVGO","CRCL"], importance: 4,
@@ -1297,64 +1298,64 @@ const SEPTEMBER_2026_SCHEDULE = [
     note: "결과: S&P 7,297.49(+1.60%)·나스닥 24,129.50(+2.31%)·다우 50,774.94(+1.18%). 10년물 4.94%·VIX 23.81·WTI $83.08·브렌트 $95.44·금 약 $3,668.5. 10월 상품수지 -$1,495억(예상 -$1,330억, 수입 사상 최대), 佛 11월 CPI 2.9%·西 4.1%, 中 10월 공업이익 +20.1% (JBizNews·CappNotes·piqmarkets·ByteWire·IndexBox) | 사전 정보: 美 11/27 13:00 ET 주식 조기 마감(KST 11/28 03:00), 채권 14:00 ET(KST 04:00). 같은 날 KST 22:30 美 10월 상품무역수지(예상 -$1,331억·이전 -$1,359억), 佛·西 11월 CPI 예비, 中 10월 공업이익 (Rio Times·SIFMA·ActionForex)" },
 
   { dateKST: "2026-11-29", timeKST: null, dateLabel: "11월 29일 (일)",
-    event: "스페인 조기 총선",
+    event: "스페인 조기 총선 (결과 확정)",
     tickers: ["SPY"], importance: 1,
-    note: "Trading Economics 캘린더 기준. 유로존 정치 변수 업데이트(11/29): 11/1 여론조사 PP 31%·PSOE 27%·Vox 19%(Wikipedia). 결과는 KST 11/30 새벽 윤곽 예상 — 미확인" },
+    note: "Trading Economics 캘린더 기준. 유로존 정치 변수 업데이트(11/29): 11/1 여론조사 PP 31%·PSOE 27%·Vox 19%(Wikipedia). 결과는 KST 11/30 새벽 윤곽 예상 — 미확인 결과(12/6): 국민당(PP) 1당·PP+Vox 우파 블록 과반 확보, 산체스 총리 패배 인정. Vox 52석으로 킹메이커 부상(Al Jazeera·MercoPress). PP 의석수 세부는 미확인" },
 
   { dateKST: "2026-11-30", timeKST: "08:00", dateLabel: "11월 30일 (월)",
-    event: "한국 10월 산업활동동향 · AWS re:Invent 개막(~12/4) · 美 사이버먼데이",
+    event: "한국 10월 산업활동동향 · AWS re:Invent 개막(~12/4) · 美 사이버먼데이 (일정 경과)",
     tickers: ["SAMSUNG","SKHY","EWY","AMZN"], importance: 2,
-    note: "산업활동동향 통계청 일정 확정(발표 시각 미확인, 통상 08:00). re:Invent 11/30~12/4 라스베이거스, 맷 가먼 기조연설 美 12/1 08:30 PT(KST 12/2 01:30) (통계청·AWS) 정정(11/29): 산업활동동향 발표 시각 08:00 확정(이데일리), timeKST null→08:00. re:Invent 개발자 기조연설 KST 12/1 12:30·CEO 기조연설 KST 12/2 01:30(AWS)" },
+    note: "산업활동동향 통계청 일정 확정(발표 시각 미확인, 통상 08:00). re:Invent 11/30~12/4 라스베이거스, 맷 가먼 기조연설 美 12/1 08:30 PT(KST 12/2 01:30) (통계청·AWS) 정정(11/29): 산업활동동향 발표 시각 08:00 확정(이데일리), timeKST null→08:00. re:Invent 개발자 기조연설 KST 12/1 12:30·CEO 기조연설 KST 12/2 01:30(AWS) | 결과 미확인(12/6 정기 점검 — 산업활동동향 수치·re:Invent 발표 확인 못함)" },
 
   { dateKST: "2026-12-01", timeKST: null, dateLabel: "12월 1일 (화)",
-    event: "한국 11월 수출입 동향 (산업부, 예상)",
+    event: "한국 11월 수출입 동향 (산업부, 예상) (결과 확정)",
     tickers: ["SAMSUNG","SKHY","EWY","KORU"], importance: 3,
-    note: "통상 매월 1일 09:00 발표 — 2026년 12월 일정은 미확인. 10월 +93.7%, 11월 1~10일 +111.9%(반도체 +331%) 업데이트(11/29): 11월 1~20일 수출 $774억(+101.5%)·반도체 $385억(+294.4%) (관세청 11/23). 12/1 발표 시각 여전히 미확인" },
+    note: "통상 매월 1일 09:00 발표 — 2026년 12월 일정은 미확인. 10월 +93.7%, 11월 1~10일 +111.9%(반도체 +331%) 업데이트(11/29): 11월 1~20일 수출 $774억(+101.5%)·반도체 $385억(+294.4%) (관세청 11/23). 12/1 발표 시각 여전히 미확인 결과(12/1 산업부): 11월 수출 $1,216.4억(+100.2%, 월간 사상 최대)·반도체 $629.8억(+264.9%, 비중 51.8%로 첫 50% 돌파), 수입 $730.3억(+42.4%), 무역흑자 $486.1억. 12/1 코스피 +1.21%(5,284.58) (이투데이·MTN). 발표 시각은 미확인" },
 
   { dateKST: "2026-12-01", timeKST: "19:00", dateLabel: "12월 1일 (화)",
-    event: "유로존 11월 HICP(예비)",
+    event: "유로존 11월 HICP(예비) (결과 확정)",
     tickers: ["XAU","SPY"], importance: 2,
-    note: "10:00 UTC. 이전 4.0%, 예상 미확인(forexfundamentals). ECB 다음 통화정책회의 12/16~17 업데이트(11/29): 예상 3.9%(ForexFundamentals)~4.0%(NordFX)로 엇갈림, 근원 예상 미확인. 佛 11월 2.9%·西 4.1%로 둔화" },
+    note: "10:00 UTC. 이전 4.0%, 예상 미확인(forexfundamentals). ECB 다음 통화정책회의 12/16~17 업데이트(11/29): 예상 3.9%(ForexFundamentals)~4.0%(NordFX)로 엇갈림, 근원 예상 미확인. 佛 11월 2.9%·西 4.1%로 둔화 결과(12/6): 헤드라인 3.7%(예상 3.9%·이전 4.0%), 근원 2.4%(예상 2.6%·이전 2.6%) — 예상 하회 (investingLive·FXStreet)" },
 
   { dateKST: "2026-12-02", timeKST: "00:00", dateLabel: "12월 2일 (수)",
-    event: "美 11월 ISM 제조업 PMI · 10월 JOLTS 구인건수",
+    event: "美 11월 ISM 제조업 PMI · 10월 JOLTS 구인건수 (결과 확정)",
     tickers: ["EWY","ETH","META","GOOGL","KORU","MSTR","MU","NVDA","SKHY","SPY","ONDO","SOL","SNDK","SOXL","QQQ","TSLA","TSM","AAPL","AMZN","AMD","CL","BTC","XAU","PLTR","AVGO","CRCL"], importance: 3,
-    note: "美 12/1 10:00 ET. JOLTS는 BLS 일정 확정, ISM 날짜는 통상 일정 기준 추정. 예상치 미확인 업데이트(11/29): ISM 제조 예상 약 55(이전 55.5)(NordFX·ISM). JOLTS 예상·이전 미확인" },
+    note: "美 12/1 10:00 ET. JOLTS는 BLS 일정 확정, ISM 날짜는 통상 일정 기준 추정. 예상치 미확인 업데이트(11/29): ISM 제조 예상 약 55(이전 55.5)(NordFX·ISM). JOLTS 예상·이전 미확인 결과(12/6): ISM 제조 55.4(예상 55.0, ISM 10월 55.5) — 신규주문 56.9(사이클 최고)·고용 54.2·가격 70.2(이전 75.2). JOLTS 10월 구인 773.9만(예상 745만, 2024년 5월 이후 최대)·채용 540만·퇴직 330만·해고 160만 (ISM·investingLive). ※investingLive는 제조 이전치를 54.5로 표기 — ISM 원자료 55.5 우선" },
 
   { dateKST: "2026-12-02", timeKST: "06:30", dateLabel: "12월 2일 (수)",
-    event: "Marvell·CrowdStrike·MongoDB·Okta 실적 (美 12/1 장마감 후, 확정)",
+    event: "Marvell·CrowdStrike·MongoDB·Okta 실적 (美 12/1 장마감 후, 확정) (결과 확정)",
     tickers: ["AVGO","NVDA","SOXL","QQQ"], importance: 3,
-    note: "Marvell 콜 13:30 PT(KST 06:30), CrowdStrike·MongoDB 콜 17:00 ET(KST 07:00), Okta 회사 공지 확정. GitLab·Credo·NetApp(Earnings Whispers). 크라우드스트라이크-지스케일러 인수 협상 보도 관련 언급 주목 업데이트(11/29): CrowdStrike IR 공지 재확인(콜 KST 07:00). Marvell 회사 가이던스 매출 $31.5억±5%·EPS $1.10±0.05, Okta EPS 예상 $0.43·MongoDB $0.08·Credo $1.03·NetApp $2.14. 옵션 내재 변동 CRDO·MDB ±17%·MRVL ±14% (247WallSt·StockTitan·Techi)" },
+    note: "Marvell 콜 13:30 PT(KST 06:30), CrowdStrike·MongoDB 콜 17:00 ET(KST 07:00), Okta 회사 공지 확정. GitLab·Credo·NetApp(Earnings Whispers). 크라우드스트라이크-지스케일러 인수 협상 보도 관련 언급 주목 업데이트(11/29): CrowdStrike IR 공지 재확인(콜 KST 07:00). Marvell 회사 가이던스 매출 $31.5억±5%·EPS $1.10±0.05, Okta EPS 예상 $0.43·MongoDB $0.08·Credo $1.03·NetApp $2.14. 옵션 내재 변동 CRDO·MDB ±17%·MRVL ±14% (247WallSt·StockTitan·Techi) 결과(12/6): Marvell 매출 $31.6억(+52%)·조정 EPS $1.11 컨센 부합, 4분기 가이던스 매출 $39억±5%(컨센 약 $39.5억)·EPS $1.38~1.56 → 시간외 약 -5%. FY2028 매출 전망 $200억, Lumentum 인수(EV $1,150억) 2027년 말 종결 목표 (Stocktwits). CrowdStrike·MongoDB·Okta 결과는 미확인" },
 
   { dateKST: "2026-12-02", timeKST: "08:00", dateLabel: "12월 2일 (수)",
-    event: "한국 11월 소비자물가(CPI)",
+    event: "한국 11월 소비자물가(CPI) (결과 확정)",
     tickers: ["EWY","KORU"], importance: 2,
-    note: "통계청 일정 확정, 발표 시각 미확인(통상 08:00). 금통위(11/26) 직후 첫 물가 지표 정정(11/29): 발표 시각 08:00 확정(이데일리), timeKST null→08:00" },
+    note: "통계청 일정 확정, 발표 시각 미확인(통상 08:00). 금통위(11/26) 직후 첫 물가 지표 정정(11/29): 발표 시각 08:00 확정(이데일리), timeKST null→08:00 결과(12/2 국가데이터처): 전년비 +2.7%(10월 2.8%), 근원(식료품·에너지 제외) +2.9%(10월 2.8%, 3개월 만에 헤드라인 상회), 석유류 +11.1%(10월 14.9%), 농산물 -8.3%. 예상치 미확인 (서플/연합)" },
 
   { dateKST: "2026-12-03", timeKST: "07:00", dateLabel: "12월 3일 (목)",
-    event: "Salesforce·Snowflake 실적 (美 12/2 장마감 후, 확정)",
+    event: "Salesforce·Snowflake 실적 (美 12/2 장마감 후, 확정) (결과 확정)",
     tickers: ["QQQ","MSFT"], importance: 2,
-    note: "Salesforce 콜 17:00 ET(KST 07:00), Snowflake 콜 14:00 PT(KST 07:00) 회사 공지 확정. Zscaler·Five Below(Earnings Whispers) 업데이트(11/29): Salesforce EPS 예상 $2.41(가이던스 매출 $114.2~115억)·Snowflake EPS -$0.32(제품매출 가이던스 $15.88~15.93억). Five Below·Netskope (StockTitan·Techi)" },
+    note: "Salesforce 콜 17:00 ET(KST 07:00), Snowflake 콜 14:00 PT(KST 07:00) 회사 공지 확정. Zscaler·Five Below(Earnings Whispers) 업데이트(11/29): Salesforce EPS 예상 $2.41(가이던스 매출 $114.2~115억)·Snowflake EPS -$0.32(제품매출 가이던스 $15.88~15.93억). Five Below·Netskope (StockTitan·Techi) 결과(12/6): Salesforce 3분기 매출 $116.3억(+13%), 4분기 가이던스 $121.4~122.9억(컨센 $123.4억 하회, 강달러) → 시간외 약 -10~11%. Snowflake 매출 +43%, 연간 제품매출 가이던스 $60.7억→$62.3억 상향 → 급등(Trefis·StockAnalysis·Motley Fool). EPS·익일 종가 미확인" },
 
   { dateKST: "2026-12-04", timeKST: "22:30", dateLabel: "12월 4일 (금)",
-    event: "미국 11월 고용보고서 (비농업 고용·실업률)",
+    event: "미국 11월 고용보고서 (비농업 고용·실업률) (결과 확정)",
     tickers: ["EWY","ETH","META","GOOGL","KORU","MSTR","MU","NVDA","SKHY","SPY","ONDO","SOL","SNDK","SOXL","QQQ","TSLA","TSM","AAPL","AMZN","AMD","CL","BTC","XAU","PLTR","AVGO","CRCL"], importance: 5,
-    note: "BLS 일정 확정(美 12/4 08:30 ET). 10월 +16.5만·실업률 4.1%. 12월 FOMC(12/8~9) 전 마지막 고용 지표 — 예상치 미확인 업데이트(11/29): 예상 비농업 +9.0만(이전 +16.5만)·실업률 4.1%(이전 4.1%)·평균시급 +0.3%(이전 +0.4%) (NordFX·Longbridge). 같은 날 KST 12/5 00:00 미시간 12월 예비" },
+    note: "BLS 일정 확정(美 12/4 08:30 ET). 10월 +16.5만·실업률 4.1%. 12월 FOMC(12/8~9) 전 마지막 고용 지표 — 예상치 미확인 업데이트(11/29): 예상 비농업 +9.0만(이전 +16.5만)·실업률 4.1%(이전 4.1%)·평균시급 +0.3%(이전 +0.4%) (NordFX·Longbridge). 같은 날 KST 12/5 00:00 미시간 12월 예비 결과(美 12/4 BLS): 비농업 -0.6만(예상 +8.0만~+9.0만, 이번 사이클 첫 감소), 9월 +6.0만→+0.3만·10월 +16.5만→+14.4만(2개월 -7.8만 하향), 실업률 4.0%(예상 4.1%), 평균시급 전월 +0.2%·전년 +3.0%(예상 +0.3%·3.0%). 발표 후 Polymarket 12월 25bp 인상 96%(발표 전 93%)·50bp 2% (BLS·Unusual Whales)" },
 
   { dateKST: "2026-12-09", timeKST: null, dateLabel: "12월 9일 (수)",
     event: "RBNZ 통화정책 발표",
     tickers: ["XAU"], importance: 1,
-    note: "RBNZ 일정 확정. 11월 회의 없음, 10/28 2.75% 동결 업데이트(11/29): 12월 회의 일정 재확인 못 함(ANZ 자료상 OCR 2.75%) — 일정 확인 필요" },
+    note: "RBNZ 일정 확정. 11월 회의 없음, 10/28 2.75% 동결 업데이트(11/29): 12월 회의 일정 재확인 못 함(ANZ 자료상 OCR 2.75%) — 일정 확인 필요 업데이트(12/6): 12/9 결정 재확인 — 25bp 인상(2.75→3.00%) 확률 88%·동결 12% (Newsquawk). 발표 시각 미확인" },
 
   { dateKST: "2026-12-10", timeKST: "22:30", dateLabel: "12월 10일 (목)",
     event: "미국 11월 소비자물가지수(CPI)",
     tickers: ["EWY","ETH","META","GOOGL","KORU","MSTR","MU","NVDA","SKHY","SPY","ONDO","SOL","SNDK","SOXL","QQQ","TSLA","TSM","AAPL","AMZN","AMD","CL","BTC","XAU","PLTR","AVGO","CRCL"], importance: 5,
-    note: "BLS 일정 확정(美 12/10 08:30 ET). FOMC 결정 다음 날 발표. 11월 PPI는 12/15. 10월 CPI +0.4%(근원 +0.3%) 업데이트(11/29): 예상치 미확인. 10월 PCE 3.8%·근원 3.3%로 상방 압력" },
+    note: "BLS 일정 확정(美 12/10 08:30 ET). FOMC 결정 다음 날 발표. 11월 PPI는 12/15. 10월 CPI +0.4%(근원 +0.3%) 업데이트(11/29): 예상치 미확인. 10월 PCE 3.8%·근원 3.3%로 상방 압력 업데이트(12/6): 예상 헤드라인 전월 0.0%(바클레이즈 -0.1%)·전년 3.7%(이전 3.7%), 근원 전월 0.2%(이전 0.3%)·전년 2.9%(Newsquawk 표기 이전 2.6% — 출처 수치 그대로, 재확인 필요). 美 12/10 08:30 ET 재확인" },
 
   { dateKST: "2026-12-18", timeKST: null, dateLabel: "12월 18일 (금)",
     event: "일본은행(BOJ) 금리 결정 (12/17~18 회의) · ECB 결정(12/17)",
     tickers: ["XAU","EWY","BTC","SPY"], importance: 4,
-    note: "BOJ 로이터 조사 71명 중 61명 1.50% 인상 예상(Newsquawk). ECB 12/16~17 회의(ECB 캘린더). 발표 시각 미확인 업데이트(11/29): ECB KST 12/17 22:15(예금금리 2.50%, HSBC·코메르츠 인상 전망), BoE KST 12/17 21:00(4.00%) (FinanceCalendar). 우에다 총재 KST 11/30 10:05 나고야 연설" },
+    note: "BOJ 로이터 조사 71명 중 61명 1.50% 인상 예상(Newsquawk). ECB 12/16~17 회의(ECB 캘린더). 발표 시각 미확인 업데이트(11/29): ECB KST 12/17 22:15(예금금리 2.50%, HSBC·코메르츠 인상 전망), BoE KST 12/17 21:00(4.00%) (FinanceCalendar). 우에다 총재 KST 11/30 10:05 나고야 연설 업데이트(12/6): 우에다 총재 11/30 나고야 연설에서 12월 인상 가능성 강하게 시사(Dow Jones). 유로존 11월 HICP 3.7%·근원 2.4%로 예상 하회" },
 
 
   { dateKST: "2026-11-24", timeKST: "06:00", dateLabel: "11월 24일 (화)",
@@ -1393,109 +1394,174 @@ const SEPTEMBER_2026_SCHEDULE = [
     note: "결과: 11/29 11:00 BTC $59,298·ETH $1,643·SOL $70.46(CoinMarketCap via IT타임스), BTC 7일 약 +0.6%·11/23 고점 $64,673. 美 현물 BTC ETF 11/23~27 -$16.4억(IBIT -$13.4억)·ETH ETF -$2.87억, 11월 BTC ETF -$57.8억 월간 최대(Bloomingbit). 11/28 WLFI 약 -50~57%(사상 최저 약 $0.017) — 바이낸스 자동 디레버리징 논란, WLFIUSDT 무기한 reduce-only 전환 (CoinRepublic)" },
 
   { dateKST: "2026-11-30", timeKST: "10:30", dateLabel: "11월 30일 (월)",
-    event: "중국 11월 국가통계국 제조업·비제조업 PMI",
+    event: "중국 11월 국가통계국 제조업·비제조업 PMI (결과 확정)",
     tickers: ["XAU","CL","EWY","SOXL"], importance: 2,
-    note: "이전 제조 49.3·비제조 49.7·종합 49.7, 예상 미확인 (NBS)" },
+    note: "이전 제조 49.3·비제조 49.7·종합 49.7, 예상 미확인 (NBS) 결과(11/30 NBS): 제조업 49.4(이전 49.3, 2개월 연속 위축). 비제조업·종합 수치는 미확인 (CGTN·People's Daily)" },
 
   { dateKST: "2026-11-30", timeKST: "10:05", dateLabel: "11월 30일 (월)",
-    event: "우에다 BOJ 총재 나고야 연설 (13:30 기자회견)",
+    event: "우에다 BOJ 총재 나고야 연설 (13:30 기자회견) (결과 확정)",
     tickers: ["XAU","BTC","SPY"], importance: 3,
-    note: "12/17~18 BOJ 1.50% 인상 기대 속 신호 주목. 같은 날 라가르드 ECB 총재 유럽의회 ECON 출석 (Longbridge/Wallstreetcn)" },
+    note: "12/17~18 BOJ 1.50% 인상 기대 속 신호 주목. 같은 날 라가르드 ECB 총재 유럽의회 ECON 출석 (Longbridge/Wallstreetcn) 결과(12/6): 연설에서 '현 금융여건 완화적, 금리 인상 지속'·'다음 회의 포함 적절히 정책 운용' 언급 — 12월 인상 가능성 강하게 시사로 해석(Dow Jones·Khaleej Times). 기자회견에선 '특별히 신호를 주려는 의도 없다'(investingLive)" },
 
   { dateKST: "2026-11-30", timeKST: null, dateLabel: "11월 30일 (월)",
-    event: "금융위원장·은행권 회동 — 증시안정펀드 논의 (보도)",
+    event: "금융위원장·은행권 회동 — 증시안정펀드 논의 (보도) (결과 확정)",
     tickers: ["EWY","KORU","SAMSUNG","SKHY"], importance: 2,
-    note: "한국경제 보도(Longbridge 인용): 11/29 증안펀드 긴급회의, 11/30 금융위원장 은행권 회동. 시각 미확인" },
+    note: "한국경제 보도(Longbridge 인용): 11/29 증안펀드 긴급회의, 11/30 금융위원장 은행권 회동. 시각 미확인 결과(12/6): 증안펀드 출자 약정 10.76조원 납입 개시 합의, 확대 규모는 미정. 기대감에 11/30 코스피 +6.21%(5,221.17)·외국인 2.9조 순매수, 삼성전자 +7.04%·SK하이닉스 +11.44% (서플/연합)" },
 
   { dateKST: "2026-11-30", timeKST: null, dateLabel: "11월 30일 (월)",
-    event: "토큰 언락 — FF·ASTER(11/30) · EIGEN·SUI(12/1) · SUI·OP(12/2) · IOTA(12/9) · GraniteShares 3배 크립토 ETF 효력(11/30)",
+    event: "토큰 언락 — FF·ASTER(11/30) · EIGEN·SUI(12/1) · SUI·OP(12/2) · IOTA(12/9) · GraniteShares 3배 크립토 ETF 효력(11/30) (일정 경과)",
     tickers: ["BTC","ETH","SOL"], importance: 1,
-    note: "FF 1.28억개(약 $1,090만, 유통량 3.6%)·EIGEN 3,680만개(약 $577만)·SUI 607만/722만개 — 11/18 가격 기준(tokenworth). GraniteShares BTC·ETH·SOL·XRP 3배 ETF 11/30 효력 예정(cryptolunar)" },
+    note: "FF 1.28억개(약 $1,090만, 유통량 3.6%)·EIGEN 3,680만개(약 $577만)·SUI 607만/722만개 — 11/18 가격 기준(tokenworth). GraniteShares BTC·ETH·SOL·XRP 3배 ETF 11/30 효력 예정(cryptolunar) | 결과 미확인(12/6 정기 점검 — 언락 후 가격 반응·GraniteShares ETF 상장 여부 확인 못함). IOTA(12/9)는 예정" },
 
   { dateKST: "2026-12-01", timeKST: "07:00", dateLabel: "12월 1일 (화)",
-    event: "Rubrik 실적 (美 11/30 장마감 후)",
+    event: "Rubrik 실적 (美 11/30 장마감 후) (일정 경과)",
     tickers: ["QQQ"], importance: 1,
-    note: "콜 KST 12/1 07:00, EPS 예상 -$0.38 (StockTitan)" },
+    note: "콜 KST 12/1 07:00, EPS 예상 -$0.38 (StockTitan) | 결과 미확인(12/6)" },
 
   { dateKST: "2026-12-02", timeKST: "22:15", dateLabel: "12월 2일 (수)",
-    event: "美 11월 ADP 민간고용",
+    event: "美 11월 ADP 민간고용 (결과 확정)",
     tickers: ["SPY","QQQ","XAU","BTC"], importance: 3,
-    note: "이전 +8.6만, 예상 미확인 (FinanceCalendar). 같은 날 호주 3분기 GDP·스위스 CPI" },
+    note: "이전 +8.6만, 예상 미확인 (FinanceCalendar). 같은 날 호주 3분기 GDP·스위스 CPI 결과(12/6): +7.6만(예상 +8.0만), 10월 +8.6만→+6.7만 하향 (Fox Business)" },
 
   { dateKST: "2026-12-04", timeKST: "00:00", dateLabel: "12월 4일 (금)",
-    event: "美 11월 ISM 서비스업 PMI · 22:30 신규 실업수당",
+    event: "美 11월 ISM 서비스업 PMI · 22:30 신규 실업수당 (결과 확정)",
     tickers: ["SPY","QQQ","XAU","BTC"], importance: 3,
-    note: "美 12/3 10:00 ET. 이전 54.5, 예상 미확인(ISM·FinanceCalendar). 실업수당 직전 18.9만. 같은 날 美 재무부 3·10·30년물 입찰 규모 발표, 젠슨 황 상원 은행위 증언(10:00 ET, Longbridge 보도)" },
+    note: "美 12/3 10:00 ET. 이전 54.5, 예상 미확인(ISM·FinanceCalendar). 실업수당 직전 18.9만. 같은 날 美 재무부 3·10·30년물 입찰 규모 발표, 젠슨 황 상원 은행위 증언(10:00 ET, Longbridge 보도) 결과(12/6): ISM 서비스 55.8(예상 54.5·이전 54.5, 2월 이후 최고) — 신규주문 61.9(2021년 12월 이후 최고)·고용 48.9(위축 전환)·가격 68.5(이전 73.0) (investingLive). 신규 실업수당 수치 미확인. 젠슨 황 상원 은행위 청문회 진행(별도 항목)" },
 
   { dateKST: "2026-12-04", timeKST: "07:00", dateLabel: "12월 4일 (금)",
-    event: "DocuSign·Samsara·Veeva·Ulta·UiPath·SentinelOne 실적 (美 12/3 장마감 후)",
+    event: "DocuSign·Samsara·Veeva·Ulta·UiPath·SentinelOne 실적 (美 12/3 장마감 후) (일정 경과)",
     tickers: ["QQQ"], importance: 1,
-    note: "EPS 예상 DocuSign $0.53·Samsara $0.03·Veeva $1.68·Ulta $5.64 (StockTitan). 회사 공지 여부 미확인" },
+    note: "EPS 예상 DocuSign $0.53·Samsara $0.03·Veeva $1.68·Ulta $5.64 (StockTitan). 회사 공지 여부 미확인 | 결과 미확인(12/6)" },
 
   { dateKST: "2026-12-05", timeKST: "00:00", dateLabel: "12월 5일 (토)",
-    event: "美 12월 미시간대 소비자심리(예비)",
+    event: "美 12월 미시간대 소비자심리(예비) (결과 확정)",
     tickers: ["SPY","QQQ","XAU"], importance: 2,
-    note: "美 12/4 10:00 ET(12/11 아님). 이전 51.5(11월 확정), 예상 미확인 (FinanceCalendar)" },
+    note: "美 12/4 10:00 ET(12/11 아님). 이전 51.5(11월 확정), 예상 미확인 (FinanceCalendar) 결과(12/6): 55.7(예상 53.0·이전 51.5), 기대지수 58.8(이전 52.9) — 2개월 연속 상승 (investingLive·Newsquawk). 기대인플레 수치 미확인" },
 
   { dateKST: "2026-12-07", timeKST: "11:00", dateLabel: "12월 7일 (월)",
     event: "나스닥 23시간 거래 개시 (美 12/6 21:00 ET)",
     tickers: ["QQQ","SPY"], importance: 2,
-    note: "Longbridge 보도 기준 — 나스닥 공식 공지로 재확인 필요" },
+    note: "Longbridge 보도 기준 — 나스닥 공식 공지로 재확인 필요 업데이트(12/6): 나스닥·NYSE Arca 美 12/6(일) 야간 세션(21:00~04:00 ET)부터 23시간 거래 개시 재확인(247WallSt·Webull). 나스닥 공식 공지 원문은 미확인" },
 
   { dateKST: "2026-12-08", timeKST: null, dateLabel: "12월 8일 (화)",
     event: "호주중앙은행(RBA) 금리 결정 (12/7~8 회의)",
     tickers: ["XAU"], importance: 2,
-    note: "현 4.85%(11월 6:3 인상). CommBank 동결 전망. 발표 시각 미확인(통상 14:30 AEDT=KST 12:30)" },
+    note: "현 4.85%(11월 6:3 인상). CommBank 동결 전망. 발표 시각 미확인(통상 14:30 AEDT=KST 12:30) 업데이트(12/6): 4.85% 동결 예상 — 시장 동결 99.6%·25bp 인하 0.4% (Newsquawk)" },
 
   { dateKST: "2026-12-08", timeKST: null, dateLabel: "12월 8일 (화)",
     event: "美 3·10·30년물 국채 입찰 (美 12/7 3년 · 12/8 10년 · 12/10 30년)",
     tickers: ["SPY","QQQ","XAU"], importance: 2,
-    note: "재무부 4분기 잠정 일정. 규모는 12/3 발표(미확인). 입찰 시각 미확인(통상 13:00 ET=KST 다음 날 03:00)" },
+    note: "재무부 4분기 잠정 일정. 규모는 12/3 발표(미확인). 입찰 시각 미확인(통상 13:00 ET=KST 다음 날 03:00) 업데이트(12/6): 입찰 규모 여전히 미확인. 美 12/8 재무부 20~30년물 바이백 (Newsquawk)" },
 
   { dateKST: "2026-12-09", timeKST: "06:00", dateLabel: "12월 9일 (수)",
-    event: "Lululemon·Synopsys 실적 (美 12/8 장마감 후, 예상)",
+    event: "Lululemon·Synopsys 실적 (美 12/8 장마감 후, 확정)",
     tickers: ["QQQ","NVDA"], importance: 1,
-    note: "EarningsWhispers·TheStreet 기준, 회사 공지 미확인. AutoZone 12/8 장전" },
+    note: "EarningsWhispers·TheStreet 기준, 회사 공지 미확인. AutoZone 12/8 장전 정정(12/6): (예상)→(확정) — Synopsys 회사 공지(콜 17:00 ET=KST 07:00, EPS 컨센 $3.09), Lululemon 콜 공지(16:30 ET=KST 06:30, EPS 컨센 $0.98). AutoZone·SailPoint 12/8 장전, Toll Brothers 12/7 장마감 후 (StockTitan/Nasdaq)" },
 
   { dateKST: "2026-12-09", timeKST: "10:30", dateLabel: "12월 9일 (수)",
     event: "중국 11월 CPI·PPI",
     tickers: ["XAU","CL","EWY"], importance: 2,
-    note: "NBS 일정 확정. 예상 미확인" },
+    note: "NBS 일정 확정. 예상 미확인 업데이트(12/6): 이전 CPI 0.7%·PPI 5.7%, Standard Chartered CPI 0.5% 전망 (Newsquawk). 같은 날 한국 3분기 GDP 잠정" },
 
   { dateKST: "2026-12-09", timeKST: "23:45", dateLabel: "12월 9일 (수)",
     event: "캐나다중앙은행(BoC) 금리 결정",
     tickers: ["CL","XAU"], importance: 1,
-    note: "현 2.50%, 예상 미확인 (BoC·ForexFundamentals)" },
+    note: "현 2.50%, 예상 미확인 (BoC·ForexFundamentals) 업데이트(12/6): 25bp 인상(2.50→2.75%) 예상 — 단기금리시장 약 92% 반영 (Newsquawk)" },
 
   { dateKST: "2026-12-10", timeKST: "06:00", dateLabel: "12월 10일 (목)",
-    event: "Adobe 실적 (美 12/9 장마감 후, 예상)",
+    event: "Adobe 실적 (美 12/9 장마감 후, 확정)",
     tickers: ["QQQ"], importance: 2,
-    note: "EarningsWhispers 기준 — 회사 공지 미확인. 같은 시각 브로드컴 실적(확정)·FOMC 직후" },
+    note: "EarningsWhispers 기준 — 회사 공지 미확인. 같은 시각 브로드컴 실적(확정)·FOMC 직후 정정(12/6): (예상)→(확정) — 회사 공지, 콜 17:00 ET(KST 07:00), EPS 컨센 $5.11 (StockTitan)" },
 
   { dateKST: "2026-12-10", timeKST: "17:30", dateLabel: "12월 10일 (목)",
     event: "스위스중앙은행(SNB) 금리 결정",
     tickers: ["XAU"], importance: 1,
-    note: "현 0%, 동결 예상 (FinanceCalendar)" },
+    note: "현 0%, 동결 예상 (FinanceCalendar) 업데이트(12/6): 0.00% 동결 예상 재확인 (Newsquawk)" },
 
   { dateKST: "2026-12-11", timeKST: "06:00", dateLabel: "12월 11일 (금)",
-    event: "Costco 실적 (美 12/10 장마감 후, 예상) · Oracle 실적일 미확정",
+    event: "Costco 실적 (美 12/10 장마감 후, 확정) · Oracle은 美 12/14로 정정",
     tickers: ["QQQ","NVDA","AMD"], importance: 2,
-    note: "Costco EarningsWhispers 기준. Oracle은 FinanceCalendar 美 12/10 장마감 후 추정이나 FourWeekMBA는 미발표 — 미확인. 같은 날 Ciena 12/10 장전" },
+    note: "Costco EarningsWhispers 기준. Oracle은 FinanceCalendar 美 12/10 장마감 후 추정이나 FourWeekMBA는 미발표 — 미확인. 같은 날 Ciena 12/10 장전 정정(12/6): Costco (예상)→(확정), 콜 17:00 ET(KST 12/11 07:00), EPS 컨센 $4.89. Oracle은 회사 IR FAQ 기준 美 12/14(월) 2회계분기 실적 — 별도 항목(KST 12/15) 추가. Ciena 12/10 장전 (StockTitan)" },
 
   { dateKST: "2026-12-11", timeKST: null, dateLabel: "12월 11일 (금)",
     event: "美 연방정부 예산 시한 만료 (美 12/11)",
     tickers: ["SPY","QQQ","XAU","BTC"], importance: 3,
-    note: "Longbridge 보도. 셧다운 리스크 — 연장안 처리 여부 주시" },
+    note: "Longbridge 보도. 셧다운 리스크 — 연장안 처리 여부 주시 업데이트(12/6): 12개 세출법안 미완료로 임시예산(CR) 유력 — 백악관은 3/31까지, 일부 민주당은 2월까지 선호. 이란 전쟁 예산 제한 쟁점, 셧다운 시 올해 세 번째(Newsweek)" },
 
   { dateKST: "2026-12-16", timeKST: "04:12", dateLabel: "12월 16일 (수)",
     event: "이더리움 Glamsterdam Hoodi 테스트넷 업그레이드",
     tickers: ["ETH"], importance: 3,
-    note: "美 12/15 19:12 UTC. ACDC #192(11/26) 결정 — 성공 시 메인넷 날짜 논의 (KuCoin)" },
+    note: "美 12/15 19:12 UTC. ACDC #192(11/26) 결정 — 성공 시 메인넷 날짜 논의 (KuCoin) 업데이트(12/6): 12/15 19:12 UTC(KST 12/16 04:12) 일정 재확인 (Crypto Briefing·Blockchain.news)" },
 
   { dateKST: "2026-12-15", timeKST: "22:30", dateLabel: "12월 15일 (화)",
     event: "미국 11월 생산자물가지수(PPI)",
     tickers: ["SPY","QQQ","XAU","BTC"], importance: 3,
-    note: "BLS 일정 확정(美 12/15 08:30 ET). 예상 미확인" }
+    note: "BLS 일정 확정(美 12/15 08:30 ET). 예상 미확인" },
+
+  { dateKST: "2026-12-04", timeKST: "00:00", dateLabel: "12월 4일 (금)",
+    event: "젠슨 황 엔비디아 CEO 상원 은행위 청문회 — 中 밀반입 첫 인정 (결과 확정)",
+    tickers: ["NVDA","AMD","AVGO","SOXL","QQQ"], importance: 4,
+    note: "결과(美 12/3 10:00 ET): 황 CEO가 '유감스럽게도 칩이 밀반입되고 있다고 본다'며 중국 밀반입을 처음 인정. 양당 의원들이 경영 적격성 추궁, Megaspeed·Alice Huang 관련 핵심 사안은 '기억 안 난다' 반복, 11/12 사임 배경으로 사내 관계 시인 (OPB·Al Jazeera). 청문회 당일 주가 반응은 미확인" },
+
+  { dateKST: "2026-12-05", timeKST: "06:00", dateLabel: "12월 5일 (토)",
+    event: "OpenAI 매출 목표 미달 보도 + 엔비디아 10-Q 지연 우려 — 美 12/4 AI주 급락 (결과 확정)",
+    tickers: ["EWY","ETH","META","GOOGL","KORU","MSTR","MU","NVDA","SKHY","SPY","ONDO","SOL","SNDK","SOXL","QQQ","TSLA","TSM","AAPL","AMZN","AMD","CL","BTC","XAU","PLTR","AVGO","CRCL"], importance: 5,
+    note: "결과(美 12/4): WSJ(美 12/3 밤) — OpenAI 11월 말 연환산 매출 약 $500억으로 내부 목표 대비 약 20% 미달, FT — 투자 유치 목표 $300억→$200억·기업가치 $1.25조로 하향. Semafor — 엔비디아 10-Q(美 12/4 기한) 지연 가능성, 크레스 CFO '리스크 점검 필요' 발언(SEC 회계 조사 연관 추정). NVDA $138.81(-7.81%)·AMD $451.14(-8.01%)·AVGO $317.18(-7.82%)·CRWV 약 -12%·ORCL -9.44%, 앤트로픽 +4%. 12/5 오전 기준 NT 10-Q 제출 여부 미확인 (SiliconANGLE·Motley Fool·Inven Global·JournalArta)" },
+
+  { dateKST: "2026-12-05", timeKST: "06:00", dateLabel: "12월 5일 (토)",
+    event: "美 주간 마감 — S&P 보합(7,297.07)·나스닥 +0.24%, 12/4 하루 -1.47%/-2.37% (결과 확정)",
+    tickers: ["EWY","ETH","META","GOOGL","KORU","MSTR","MU","NVDA","SKHY","SPY","ONDO","SOL","SNDK","SOXL","QQQ","TSLA","TSM","AAPL","AMZN","AMD","CL","BTC","XAU","PLTR","AVGO","CRCL"], importance: 5,
+    note: "결과(美 12/4): S&P 7,297.07(-1.47%, 주간 -0.01%)·나스닥 24,186.78(-2.37%, 주간 +0.24%)·다우 50,760.79(-0.77%, 주간 -0.03%)·러셀 2,772.90. VIX 21.67(+17.4%), 10년물 5.022%(-5.4bp)·DXY 104.95·WTI $83.15·금 $3,783.30. 주간 등락률은 11/27 종가 대비 계산치 (JournalArta·STL.News)" },
+
+  { dateKST: "2026-12-04", timeKST: "15:30", dateLabel: "12월 4일 (금)",
+    event: "코스피 주간 — 6연속 상승 5,518 후 12/4 -5.01% 사이드카 (결과 확정)",
+    tickers: ["SAMSUNG","SKHY","EWY","KORU","SOXL"], importance: 5,
+    note: "결과: 11/30 5,221.17(+6.21%, 증안펀드 기대)·12/1 5,284.58(+1.21%)·12/2 약 5,348.86(+1.22%)·12/3 5,518.27(+3.17%, 6연속·6거래일 +17.47%)·12/4 5,241.55(-5.01%, OpenAI 쇼크, 코스피·코스닥 동반 매도 사이드카, 외국인 약 9,580억 순매도). 주간 +6.63%(11/27 4,915.68 대비 계산). 12/4 삼성전자 188,800원(-6.07%)·SK하이닉스 1,253,000원(-6.28%), 코스닥 711.39(-5.92%), 원/달러 1,322.7원 (onblanc·서플·MTN)" },
+
+  { dateKST: "2026-12-06", timeKST: null, dateLabel: "12월 6일 (일)",
+    event: "크립토 주간 — BTC $40K대 급락(2년래 최저)·양자 보안 우려·ETF $18억 유출 (결과 확정)",
+    tickers: ["BTC","ETH","SOL","MSTR","COIN","CRCL"], importance: 5,
+    note: "결과: BTC 12/1 $59,621 → 12/4 종가 $45,358(-14.03%, 7일 -24.23%, 장중 $42,715) → 12/5 오전 $41,400(CEO Economy), 12/6 약 $43,864(Sunday Guardian). 美 기관 12/3 포스트 양자 암호 전환 가속 권고로 서명 위조 우려 재부각, 비트코인 코어 기여자 2027년 1월 말까지 제안 초안 예정. 美 현물 BTC ETF 11/30~12/4 -$18.0억(IBIT -$15.4억), ETH ETF 주간 -$3.65억. 이틀간 청산 $70억+(Alphractal), 12/3 실현손실 약 $40억 사상 최대(Glassnode). ETH·SOL 가격 미확인" },
+
+  { dateKST: "2026-12-10", timeKST: "06:00", dateLabel: "12월 10일 (목)",
+    event: "엔비디아 10-Q 연장 기한 (美 12/9, 추정)",
+    tickers: ["NVDA","SOXL","QQQ"], importance: 4,
+    note: "SEC 규정상 NT 10-Q 제출 시 5일 연장 가능 — 美 12/4 기한 기준 12/9 추정(Motley Fool은 '연장 요청 가능'으로만 보도). 12/5 기준 EDGAR에 10-Q·NT 10-Q 없음(Inven Global) — 제출 여부·기한 미확인. FOMC·브로드컴 실적과 겹침" },
+
+  { dateKST: "2026-12-07", timeKST: "19:00", dateLabel: "12월 7일 (월)",
+    event: "유로존 3분기 GDP 확정치 · 독일 10월 공장수주 · 일본 3분기 GDP 2차(날짜 충돌)",
+    tickers: ["XAU","SPY"], importance: 1,
+    note: "유로존 속보·잠정 전분기비 0.4%(2분기 0.6%). 일본 3분기 GDP 2차 — Newsquawk는 12/7, SBS Biz는 12/8로 표기(속보 연율 -0.1%) — 날짜 미확인. 발표 시각 미확인(유로스타트 통상 11:00 CET=KST 19:00) (Newsquawk·서플)" },
+
+  { dateKST: "2026-12-08", timeKST: null, dateLabel: "12월 8일 (화)",
+    event: "한국 10월 경상수지 · 중국 11월 수출입",
+    tickers: ["EWY","KORU","SAMSUNG","SKHY","CL","XAU"], importance: 2,
+    note: "한국 9월 경상흑자 $600억 돌파·41개월 연속 흑자, 中 10월 수출 +35% 이상. 발표 시각·예상치 미확인 (서플/SBS Biz)" },
+
+  { dateKST: "2026-12-08", timeKST: "22:30", dateLabel: "12월 8일 (화)",
+    event: "美 10월 무역수지",
+    tickers: ["SPY","QQQ","XAU"], importance: 2,
+    note: "美 12/8 08:30 ET. 이전 -$1,050억(9월), 예상 미확인 (Rio Times·서플). 같은 날 EIA 단기에너지전망(STEO)" },
+
+  { dateKST: "2026-12-09", timeKST: null, dateLabel: "12월 9일 (수)",
+    event: "한국 3분기 GDP 잠정치",
+    tickers: ["EWY","KORU","SAMSUNG","SKHY"], importance: 2,
+    note: "속보치 전분기비 +1.0%·전년비 +3.4%. 발표 시각 미확인(한은 통상 08:00) (서플/SBS Biz)" },
+
+  { dateKST: "2026-12-10", timeKST: "15:20", dateLabel: "12월 10일 (목)",
+    event: "한국 12월 선물·옵션 동시만기일",
+    tickers: ["EWY","KORU","SAMSUNG","SKHY"], importance: 3,
+    note: "거래소 규정상 3·6·9·12월 둘째 목요일(12/10) — 별도 공지로는 미확인. 15:20 장 마감 동시호가 변동성 주의, 美 CPI(22:30)와 같은 날" },
+
+  { dateKST: "2026-12-11", timeKST: null, dateLabel: "12월 11일 (금)",
+    event: "한국 12월 1~10일 수출 · 英 10월 GDP · IEA 월간 석유시장보고서",
+    tickers: ["SAMSUNG","SKHY","EWY","KORU","CL"], importance: 2,
+    note: "관세청 1~10일 수출 — 11월 1~10일 +111.9%(반도체 +331%). 英 10월 GDP 전월비 컨센 0.1%. 시각 미확인 (서플·Newsquawk)" },
+
+  { dateKST: "2026-12-15", timeKST: "06:00", dateLabel: "12월 15일 (화)",
+    event: "Oracle(ORCL) 2회계분기 실적 (美 12/14 장마감 후, 확정)",
+    tickers: ["ORCL","NVDA","AMD","QQQ"], importance: 4,
+    note: "Oracle IR FAQ 기준 美 12/14(월) 발표(StockTitan 인용) — 발표·콜 시각 미확인(통상 장마감 후). 12/4 OpenAI 매출 목표 미달 보도로 ORCL -9.44% — OpenAI 계약·RPO 언급 주목. ORCL은 파일 내 신규 티커" }
 ];
 
 /**
@@ -1508,44 +1574,49 @@ const SEPTEMBER_2026_SCHEDULE = [
  * 위 SEPTEMBER_2026_SCHEDULE 일정도 같은 구간이면 패널에 자동으로 함께 나옵니다.
  */
 const DAILY_SCHEDULE = [
-  // 11월 30일 (월) 07:00 ~ 12월 1일 (화) 07:00  ※ 美 EST 기준
-  { dateKST: "2026-11-30", timeKST: "08:00", country: "미국",
-    event: "주말 이후 美 지수선물·원유 거래 재개", importance: 2,
-    detail: "(11/27 S&P 7,297.49·나스닥 24,129.50 — 주간 +5.60%/+6.68% · 10년물 4.94% · VIX 23.81 · WTI $83.08·브렌트 $95.44 · BTC 약 $59.3K(11/29) · OPEC+ 11/29 회의·스페인 총선 결과 확인 필요)" },
+  // 12월 7일 (월) 07:00 ~ 12월 8일 (화) 07:00  ※ 美 EST 기준
+  { dateKST: "2026-12-07", timeKST: "08:00", country: "미국",
+    event: "주말 이후 美 지수선물·원유 거래 재개", importance: 3,
+    detail: "(12/4 S&P 7,297.07(-1.47%)·나스닥 24,186.78(-2.37%) · NVDA $138.81(-7.81%, OpenAI 쇼크·10-Q 지연 우려) · 10년물 5.022% · VIX 21.67 · WTI $83.15 · BTC 약 $43.9K(12/6) · FOMC 블랙아웃 중)" },
 
-  { dateKST: "2026-11-30", timeKST: "08:00", country: "한국",
-    event: "10월 산업활동동향", importance: 2,
-    detail: "(통계청 · 예상치 미확인)" },
-
-  { dateKST: "2026-11-30", timeKST: "09:00", country: "한국",
+  { dateKST: "2026-12-07", timeKST: "09:00", country: "한국",
     event: "코스피·코스닥 개장", importance: 4,
-    previous: "4,915.68",
-    detail: "(11/27 +4.34% · 코스닥 708.99(+8.13%) · 원/달러 1,337.9원 · 11/26 금통위 3.25% 인상 · 금융위원장 은행권 회동·증안펀드 논의 보도)" },
+    previous: "5,241.55",
+    detail: "(12/4 -5.01% 사이드카 · 코스닥 711.39(-5.92%) · 원/달러 1,322.7원 · 외국인 9,580억 순매도 · 주간 +6.63%)" },
 
-  { dateKST: "2026-11-30", timeKST: "10:05", country: "일본",
-    event: "우에다 BOJ 총재 나고야 연설 (13:30 기자회견)", importance: 3 },
+  { dateKST: "2026-12-07", timeKST: "11:00", country: "미국",
+    event: "나스닥·NYSE Arca 23시간 거래 첫 야간 세션 진행 중 (美 12/6 21:00 ET 개시)", importance: 2,
+    detail: "(야간 세션 21:00~04:00 ET = KST 11:00~18:00)" },
 
-  { dateKST: "2026-11-30", timeKST: "10:30", country: "중국",
-    event: "11월 국가통계국 제조업 PMI", importance: 2,
-    previous: "49.3",
-    detail: "(비제조업 이전 49.7 · 예상 미확인)" },
-
-  { dateKST: "2026-11-30", timeKST: "15:30", country: "한국",
+  { dateKST: "2026-12-07", timeKST: "15:30", country: "한국",
     event: "코스피·코스닥 마감", importance: 3,
-    previous: "4,915.68",
-    detail: "(삼성전자 179,100원 · SK하이닉스 1,110,000원 — 11/27 종가 · SK하이닉스 배당 기준일(주당 2만원))" },
+    previous: "5,241.55",
+    detail: "(12/4 삼성전자 188,800원 · SK하이닉스 1,253,000원 · 12/10 선물·옵션 동시만기 주간)" },
 
-  { dateKST: "2026-11-30", timeKST: "23:30", country: "미국",
+  { dateKST: "2026-12-07", timeKST: "19:00", country: "유로존",
+    event: "3분기 GDP 확정치", importance: 1,
+    previous: "0.4%",
+    detail: "(전분기비 · 발표 시각 통상 기준, 미확인)" },
+
+  { dateKST: "2026-12-07", timeKST: "23:30", country: "미국",
     event: "美 정규장 개장", importance: 3,
-    detail: "(사이버먼데이 · NVIDIA GTC DC 워크숍·AWS re:Invent 개막 · MSCI 리밸런싱(Strategy 제외) 마감 동시호가 · 이번 주 ISM 12/2 00:00·고용 12/4 22:30)" },
+    detail: "(FOMC 12/10 04:00 · CPI 12/10 22:30 · 브로드컴·어도비 12/10 07:00 · SpaceX 락업 12/8 · 셧다운 시한 12/11)" },
 
-  { dateKST: "2026-12-01", timeKST: "06:00", country: "미국",
-    event: "美 정규장 마감 — MSCI 11월 정기변경 반영", importance: 3,
-    detail: "(Strategy 제외 강제 매도 추정 약 $28억~최대 $88억)" },
+  { dateKST: "2026-12-08", timeKST: "01:00", country: "미국",
+    event: "뉴욕연은 11월 1년 기대인플레이션", importance: 2,
+    previous: "3.9%" },
 
-  { dateKST: "2026-12-01", timeKST: "07:00", country: "미국",
-    event: "Rubrik 실적 콜 (11/30 장마감 후)", importance: 1,
-    forecast: "EPS -$0.38" }
+  { dateKST: "2026-12-08", timeKST: "03:00", country: "미국",
+    event: "3년물 국채 입찰 (美 12/7)", importance: 2,
+    detail: "(입찰 시각 통상 13:00 ET 기준·규모 미확인)" },
+
+  { dateKST: "2026-12-08", timeKST: "06:00", country: "미국",
+    event: "美 정규장 마감", importance: 3 },
+
+  { dateKST: "2026-12-08", timeKST: "06:00", country: "미국",
+    event: "Toll Brothers 실적 (美 12/7 장마감 후, 확정)", importance: 1,
+    forecast: "EPS $4.88",
+    detail: "(콜 12/8 08:30 ET · 발표 시각 미확인)" }
 ];
 
 function sortedByDate(list) {
