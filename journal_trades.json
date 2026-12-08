@@ -2999,5 +2999,28 @@
   "typeTxt": "청산",
   "ccy": "USDT",
   "slAuto": null
+ },
+ {
+  "id": "4166039783706685441-1796660060713-1796678702882",
+  "ex": "OKX",
+  "instId": "TSLA-USDT-SWAP",
+  "sym": "TSLA",
+  "side": "short",
+  "lever": 5.0,
+  "openPx": 366.2,
+  "closePx": 366.79,
+  "size": 0.28,
+  "notional": 102.536,
+  "openTime": 1796660060713,
+  "closeTime": 1796678702882,
+  "holdMin": 310.7,
+  "pnl": -0.1652,
+  "fee": -0.0718578,
+  "funding": 0.0,
+  "realized": -0.2370578,
+  "pnlRatio": -0.001611,
+  "typeTxt": "청산",
+  "ccy": "USDT",
+  "slAuto": 461.5
  }
 ]
