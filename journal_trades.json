@@ -3022,5 +3022,28 @@
   "typeTxt": "청산",
   "ccy": "USDT",
   "slAuto": 461.5
+ },
+ {
+  "id": "4168859122042368001-1796744083543-1796746221220",
+  "ex": "OKX",
+  "instId": "META-USDT-SWAP",
+  "sym": "META",
+  "side": "short",
+  "lever": 5.0,
+  "openPx": 663.68,
+  "closePx": 662.05,
+  "size": 0.92,
+  "notional": 610.5856,
+  "openTime": 1796744083543,
+  "closeTime": 1796746221220,
+  "holdMin": 35.6,
+  "pnl": 1.4996,
+  "fee": -0.42666012,
+  "funding": 0.0,
+  "realized": 1.07293988,
+  "pnlRatio": 0.002456,
+  "typeTxt": "청산",
+  "ccy": "USDT",
+  "slAuto": 662.0
  }
 ]
