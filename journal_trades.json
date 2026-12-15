@@ -3206,5 +3206,28 @@
   "typeTxt": "청산",
   "ccy": "USDT",
   "slAuto": 150.53
+ },
+ {
+  "id": "4189039995840589826-1797345520450-1797346566268",
+  "ex": "OKX",
+  "instId": "AAPL-USDT-SWAP",
+  "sym": "AAPL",
+  "side": "long",
+  "lever": 5.0,
+  "openPx": 333.32,
+  "closePx": 331.19866666666667,
+  "size": 2.25,
+  "notional": 749.97,
+  "openTime": 1797345520450,
+  "closeTime": 1797346566268,
+  "holdMin": 17.4,
+  "pnl": -4.773,
+  "fee": -0.7475835,
+  "funding": 0.0,
+  "realized": -5.5205835,
+  "pnlRatio": -0.006364,
+  "typeTxt": "청산",
+  "ccy": "USDT",
+  "slAuto": 329.8
  }
 ]
