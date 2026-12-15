@@ -3183,5 +3183,28 @@
   "typeTxt": "청산",
   "ccy": "USDT",
   "slAuto": null
+ },
+ {
+  "id": "4188461437170708481-1797328278058-1797345095255",
+  "ex": "OKX",
+  "instId": "SPCX-USDT-SWAP",
+  "sym": "SPCX",
+  "side": "short",
+  "lever": 5.0,
+  "openPx": 146.44590631364562,
+  "closePx": 148.02040733197555,
+  "size": 4.91,
+  "notional": 719.0494,
+  "openTime": 1797328278058,
+  "closeTime": 1797345095255,
+  "holdMin": 280.3,
+  "pnl": -7.7308,
+  "fee": -0.57292386,
+  "funding": 0.0,
+  "realized": -8.30372386,
+  "pnlRatio": -0.010751,
+  "typeTxt": "청산",
+  "ccy": "USDT",
+  "slAuto": 150.53
  }
 ]
