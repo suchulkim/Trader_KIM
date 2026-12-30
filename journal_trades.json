@@ -3321,5 +3321,28 @@
   "typeTxt": "청산",
   "ccy": "USDT",
   "slAuto": 1610.68
+ },
+ {
+  "id": "4209457252290752513-1797954002109-1798642094745",
+  "ex": "OKX",
+  "instId": "PLTR-USDT-SWAP",
+  "sym": "PLTR",
+  "side": "short",
+  "lever": 1.0,
+  "openPx": 205.24,
+  "closePx": 215.93,
+  "size": 1.42,
+  "notional": 291.4408,
+  "openTime": 1797954002109,
+  "closeTime": 1798642094745,
+  "holdMin": 11468.2,
+  "pnl": -15.1798,
+  "fee": -0.21159846,
+  "funding": -0.01488464,
+  "realized": -15.4062831,
+  "pnlRatio": -0.052085,
+  "typeTxt": "청산",
+  "ccy": "USDT",
+  "slAuto": 215.89
  }
 ]
